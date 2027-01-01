@@ -15,5 +15,15 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.5.0",
     "vite": "^6.3.5"
+  },
+  "description": "Compare two prompt versions against the same test cases and catch regressions.",
+  "license": "MIT",
+  "homepage": "https://promptcheckk.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aditya3380-a11y/PromptCheck.git"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
