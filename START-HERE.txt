@@ -1,0 +1,11 @@
+PROMPTCHECK — START HERE
+
+1. Install Node.js LTS from https://nodejs.org/ if it is not already installed.
+2. Extract this ZIP to a folder you can edit.
+3. Double-click start-promptcheck.bat. It installs the project packages the first time and opens PromptCheck in your browser.
+4. Keep the terminal window open while using the app. Press Ctrl+C in that window to stop it.
+5. Edit the source files in src/ and start-promptcheck.bat again to use your changes.
+
+Demo mode works without API keys. To connect sign-in and live Gemini locally, follow README.md and copy .env.example to .env.local, then enter your own Supabase browser settings. Live Gemini also needs the server-only Netlify environment variables in README.md; never put server secrets in VITE_ variables or share them in this ZIP.
+
+For build and deployment instructions, see README.md. Do not share your configured .env or .env.local files.
