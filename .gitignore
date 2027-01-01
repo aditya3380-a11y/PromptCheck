@@ -1,10 +1,8 @@
-git add .gitignore .env.example
-git statusnode_modules
+node_modules
 dist
 .env
 .env.local
 .netlify
-
 .env.*
 !.env.example
 *.zip
